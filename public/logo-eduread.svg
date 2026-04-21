@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 280" width="120" height="280">
+  <!-- Books at top -->
+  <g id="books">
+    <!-- Spine lines for 3D effect -->
+    <path d="M 30 40 L 35 35" stroke="#2563eb" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <path d="M 50 40 L 55 35" stroke="#2563eb" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <path d="M 70 40 L 75 35" stroke="#2563eb" stroke-width="3" stroke-linecap="round" fill="none"/>
+
+    <!-- Book covers -->
+    <path d="M 25 40 L 30 35 L 50 35 L 45 40 Z" stroke="#2563eb" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+    <path d="M 45 40 L 50 35 L 70 35 L 65 40 Z" stroke="#2563eb" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+    <path d="M 65 40 L 70 35 L 90 35 L 85 40 Z" stroke="#2563eb" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+
+    <!-- Front pages -->
+    <path d="M 25 40 L 45 40 L 42 65 L 20 65 Z" stroke="#2563eb" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+    <path d="M 45 40 L 65 40 L 62 65 L 42 65 Z" stroke="#2563eb" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+    <path d="M 65 40 L 85 40 L 82 65 L 62 65 Z" stroke="#2563eb" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+
+    <!-- Page details -->
+    <line x1="27" y1="50" x2="42" y2="50" stroke="#2563eb" stroke-width="1.5" opacity="0.6"/>
+    <line x1="27" y1="57" x2="42" y2="57" stroke="#2563eb" stroke-width="1.5" opacity="0.6"/>
+    <line x1="47" y1="50" x2="62" y2="50" stroke="#2563eb" stroke-width="1.5" opacity="0.6"/>
+    <line x1="47" y1="57" x2="62" y2="57" stroke="#2563eb" stroke-width="1.5" opacity="0.6"/>
+    <line x1="67" y1="50" x2="82" y2="50" stroke="#2563eb" stroke-width="1.5" opacity="0.6"/>
+    <line x1="67" y1="57" x2="82" y2="57" stroke="#2563eb" stroke-width="1.5" opacity="0.6"/>
+  </g>
+
+  <!-- Text "eduread" -->
+  <g id="text">
+    <text x="60" y="130" font-family="Arial, sans-serif" font-size="48" font-weight="900" text-anchor="middle" fill="black" letter-spacing="2">
+      e
+    </text>
+    <text x="60" y="170" font-family="Arial, sans-serif" font-size="48" font-weight="900" text-anchor="middle" fill="black" letter-spacing="2">
+      d
+    </text>
+    <text x="60" y="210" font-family="Arial, sans-serif" font-size="48" font-weight="900" text-anchor="middle" fill="black" letter-spacing="2">
+      u
+    </text>
+    <text x="60" y="250" font-family="Arial, sans-serif" font-size="48" font-weight="900" text-anchor="middle" fill="black" letter-spacing="2">
+      r
+    </text>
+    <text x="60" y="210" font-family="Arial, sans-serif" font-size="48" font-weight="900" text-anchor="end" fill="black" letter-spacing="2">
+      ea
+    </text>
+    <text x="60" y="250" font-family="Arial, sans-serif" font-size="48" font-weight="900" text-anchor="start" fill="black" letter-spacing="2">
+      d
+    </text>
+  </g>
+
+  <!-- Blue dot after 'd' -->
+  <circle cx="95" cy="225" r="6" fill="#2563eb"/>
+</svg>

@@ -1,0 +1,11 @@
+[phases.setup]
+nixpkgs = ["php83", "composer", "nodejs_18", "postgresql"]
+
+[phases.install]
+cmds = ["composer install --no-dev --optimize-autoloader"]
+
+[phases.build]
+cmds = ["npm install", "npm run build"]
+
+[phases.start]
+cmd = "php artisan migrate --force && vendor/bin/heroku-php-apache2 public/"

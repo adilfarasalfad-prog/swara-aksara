@@ -1,0 +1,241 @@
+/* Global Dark Mode Styles */
+
+/* Body & Background */
+.dark {
+    color-scheme: dark;
+}
+
+.dark body {
+    background-color: #1f2937;
+    color: #f9fafb;
+}
+
+/* Sidebar */
+.dark aside {
+    background-color: #374151;
+    border-color: #4b5563;
+}
+
+.dark nav a {
+    color: #d1d5db;
+}
+
+.dark nav a:hover {
+    background-color: #4b5563;
+    color: #f9fafb;
+}
+
+/* Header */
+.dark header {
+    background-color: #374151;
+    border-color: #4b5563;
+    color: #f9fafb;
+}
+
+.dark header h1,
+.dark header p {
+    color: #f9fafb;
+}
+
+.dark header p {
+    color: #d1d5db;
+}
+
+/* Main Content */
+.dark main {
+    background-color: #111827;
+}
+
+/* Tables */
+.dark table {
+    background-color: #374151;
+    color: #f9fafb;
+}
+
+.dark thead {
+    background-color: #1f2937;
+    color: #9ca3af;
+}
+
+.dark tbody tr {
+    border-color: #4b5563;
+}
+
+.dark tbody tr:hover {
+    background-color: #4b5563;
+}
+
+.dark td {
+    color: #f9fafb;
+}
+
+/* Cards & Containers */
+.dark .bg-white {
+    background-color: #374151;
+    border-color: #4b5563;
+    color: #f9fafb;
+}
+
+.dark .rounded-2xl {
+    background-color: #374151;
+    border-color: #4b5563;
+}
+
+/* Input Fields */
+.dark input,
+.dark textarea,
+.dark select {
+    background-color: #4b5563;
+    border-color: #6b7280;
+    color: #f9fafb;
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+    color: #9ca3af;
+}
+
+.dark input:focus,
+.dark textarea:focus,
+.dark select:focus {
+    background-color: #5a6370;
+    border-color: #0ea5e9;
+}
+
+/* Buttons */
+.dark .btn-primary,
+.dark .bg-blue-500,
+.dark .bg-teal-700 {
+    background-color: #0284c7;
+}
+
+.dark .bg-blue-500:hover,
+.dark .bg-teal-700:hover {
+    background-color: #0369a1;
+}
+
+.dark .btn-secondary {
+    background-color: #4b5563;
+    color: #f9fafb;
+}
+
+.dark .btn-secondary:hover {
+    background-color: #5a6370;
+}
+
+/* Badges & Status */
+.dark .badge,
+.dark .px-3.py-1 {
+    background-color: #4b5563;
+    color: #f9fafb;
+}
+
+/* Modal & Overlays */
+.dark .modal,
+.dark .bg-white {
+    background-color: #374151;
+    border-color: #4b5563;
+    color: #f9fafb;
+}
+
+.dark .backdrop,
+.dark .bg-black {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+
+/* Text */
+.dark .text-gray-800 {
+    color: #f9fafb;
+}
+
+.dark .text-gray-600,
+.dark .text-gray-500 {
+    color: #d1d5db;
+}
+
+.dark .text-gray-400 {
+    color: #9ca3af;
+}
+
+/* Borders */
+.dark .border-b,
+.dark .border-t,
+.dark .border-r,
+.dark .border-l,
+.dark .border {
+    border-color: #4b5563;
+}
+
+/* Shadows */
+.dark .shadow,
+.dark .shadow-md,
+.dark .shadow-lg {
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Hover States */
+.dark .hover\:bg-gray-100:hover {
+    background-color: #4b5563;
+}
+
+.dark .hover\:text-gray-900:hover {
+    color: #f9fafb;
+}
+
+/* Special Elements */
+.dark .info-box {
+    background-color: #4b5563;
+    border-color: #6b7280;
+}
+
+.dark .category-card {
+    background-color: #374151;
+    border-color: #4b5563;
+}
+
+.dark .category-card:hover {
+    background-color: #4b5563;
+}
+
+.dark .book-card {
+    background-color: #374151;
+    border-color: #4b5563;
+}
+
+/* Form Elements */
+.dark .form-control {
+    background-color: #4b5563;
+    border-color: #6b7280;
+    color: #f9fafb;
+}
+
+.dark .form-control:focus {
+    background-color: #5a6370;
+    border-color: #0ea5e9;
+}
+
+/* Status Badges */
+.dark .bg-green-100 {
+    background-color: #064e3b;
+    color: #86efac;
+}
+
+.dark .bg-yellow-100 {
+    background-color: #713f12;
+    color: #fde047;
+}
+
+.dark .bg-red-100 {
+    background-color: #7f1d1d;
+    color: #fca5a5;
+}
+
+.dark .bg-blue-100 {
+    background-color: #082f49;
+    color: #7dd3fc;
+}
+
+/* Toggle Switch Dark Mode */
+.dark .peer-checked\:bg-blue-600 {
+    background-color: #0284c7;
+}
